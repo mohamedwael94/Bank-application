@@ -95,6 +95,10 @@ section.first-section img.image-mockups {
     right: -135px;
 }
 
+section.features-section {
+    padding-bottom: 100px;
+}
+
 section.features-section div.features-header {
     width: 635px;
 }
@@ -143,4 +147,44 @@ section.features-section div.features-grid p {
     letter-spacing: -0.25px;
     color: var(--gray-600);
     padding: 24px 0 0 0;
+}
+
+section.latest-articles div h2 {
+    padding-bottom: 56px;
+}
+
+section.latest-articles div.articles-grid {
+    display: flex;
+    height: 660px;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+section.latest-articles div.articles-grid div.articles-card img {
+    width: 255px;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+
+section.latest-articles div.articles-grid div.articles-card small {
+    font-size: 10px;
+    line-height: 1.1;
+    color: var(--gray-600);
+    padding-bottom: 16px;
+    display: block;
+}
+
+section.latest-articles div.articles-grid div.articles-card h3 {
+    font-size: 14px;
+    line-height: 1.2;
+    color: var(--blue-950);
+    letter-spacing: -0.25px;
+    padding-bottom: 8px;
+}
+
+section.latest-articles div.articles-grid div.articles-card p {
+    font-size: 14px;
+    line-height: 1.1;
+    color: var(--gray-600);
 }
