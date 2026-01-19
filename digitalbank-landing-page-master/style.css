@@ -95,3 +95,52 @@ section.first-section img.image-mockups {
     right: -135px;
 }
 
+section.features-section div.features-header {
+    width: 635px;
+}
+
+section.features-section div.features-header h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.75px;
+    color: var(--blue-950);
+}
+
+section.features-section div.features-header p {
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: -0.25px;
+    color: var(--gray-600);
+    padding-top: 32px;
+}
+
+section.features-section div.features-grid div.feature-card {
+    width: 255px;
+}
+
+section.features-section div.features-grid {
+    display: flex;
+    margin-top: 72px;
+    justify-content: space-between;
+}
+
+section.features-section div.features-grid img {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 40px;
+}
+
+section.features-section div.features-grid h3 {
+    font-size: 24px;
+    line-height: 1.1;
+    letter-spacing: -0.4px;
+    color: var(--blue-950);
+}
+
+section.features-section div.features-grid p {
+    font-size: 16px;
+    line-height: 1.1;
+    letter-spacing: -0.25px;
+    color: var(--gray-600);
+    padding: 24px 0 0 0;
+}
