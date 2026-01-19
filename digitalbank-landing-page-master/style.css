@@ -149,13 +149,16 @@ section.features-section div.features-grid p {
     padding: 24px 0 0 0;
 }
 
+section.latest-articles {
+    margin-bottom: 100px;
+}
+
 section.latest-articles div h2 {
     padding-bottom: 56px;
 }
 
 section.latest-articles div.articles-grid {
     display: flex;
-    height: 660px;
     justify-content: space-between;
     gap: 32px;
 }
@@ -187,4 +190,47 @@ section.latest-articles div.articles-grid div.articles-card p {
     font-size: 14px;
     line-height: 1.1;
     color: var(--gray-600);
+}
+
+footer {
+    background: var(--blue-950);
+    padding: 60px 0;
+}
+
+footer div.footer-container {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+
+footer .social-links {
+    margin-top: 50px;
+    display: flex;
+    gap: 15px;
+}
+
+footer div.footer-container div.footer-content {
+    text-align: center;
+}
+
+footer li {
+    list-style: none;
+}
+
+footer li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer ul {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+footer p {
+    font-size: 14px;
+    color: var(--gray-600);
+    padding-top: 24px;
 }
